@@ -13,8 +13,9 @@ Operations Support Specialist (L3) — Azure, Microsoft 365, Sophos and hybrid-c
 Review gates, scoped permissions, audit logging, and customer-data exclusions come before agent access — not after an incident.
 
 ## Education
-- BSc Cyber Security, University of Gloucestershire (2026)
-- HND in Computer Networks
+- BSc Cyber Security, University of Gloucestershire (2025)
+- Qualifi Level 5 Diploma in IT – Networking (2023)
 
 Open to global remote · UTC+5:30 (follow-the-sun cover for EU mornings and APAC)
+
 LinkedIn: https://www.linkedin.com/in/mohomedumair

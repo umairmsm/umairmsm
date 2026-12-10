@@ -1,16 +1,20 @@
-## Hi there 👋
+# Mohomed Umair
 
-<!--
-**umairmsm/umairmsm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Operations Support Specialist (L3) — Azure, Microsoft 365, Sophos and hybrid-cloud infrastructure by day. I build the guardrails before letting AI agents near production.
 
-Here are some ideas to get you started:
+## What I build in public
+- **agent-loop-kit** — autonomous multi-agent supervision loop: builder agents code, Claude Code independently gates every commit.
+- **wp-site-kit** — WordPress from an empty folder to production: skills, starter and read-only reviewers for Claude Code / AGENTS.md agents.
+- **agent-skills-kit** — stack-based skill library and multi-agent context scaffolder for Claude Code and Antigravity.
+- **second-brain-kit** — hardened multi-agent PARA second brain for Claude Code, Antigravity and Hermes AI.
+- **n8n-gcp-deploy** — low-cost n8n on Google Cloud Platform, automation that stays cheap and maintainable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## How I work
+Review gates, scoped permissions, audit logging, and customer-data exclusions come before agent access — not after an incident.
+
+## Education
+- BSc Cyber Security, University of Gloucestershire (2026)
+- HND in Computer Networks
+
+Open to global remote · UTC+5:30 (follow-the-sun cover for EU mornings and APAC)
+LinkedIn: https://www.linkedin.com/in/mohomedumair

@@ -106,7 +106,7 @@ def svg(name, w, h, title, desc, body, css='', still='', glow=(.7, .5), r=16):
 <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="{gx * w}" cy="{gy * h}" r="{max(w, h) * .45}"><stop offset="0" stop-color="{SKY}" stop-opacity=".24"/><stop offset="1" stop-color="{SKY}" stop-opacity="0"/></radialGradient>
 <radialGradient id="fg" gradientUnits="userSpaceOnUse" cx="{gx * w}" cy="{gy * h}" r="{max(w, h) * .48}"><stop offset=".2" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
 <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="{w}" height="{h}"><rect width="{w}" height="{h}" fill="url(#fg)"/></mask>
-<linearGradient id="shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <clipPath id="card"><rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="{r}"/></clipPath>
 </defs>
 <style>
@@ -193,7 +193,7 @@ def hero_scene(g):
               ('56%', f'opacity:1;transform:{d(4.6, 2.4)};animation-timing-function:ease-in'), ('60%,100%', f'opacity:0;transform:{d(5.2, 2.4, -2.4)}'))
     css += kf('pb', ('0%,57%', f'opacity:0;transform:{d(2.6, 7)}'), ('59%', f'opacity:1;transform:{d(2.6, 7)};{E}'), ('64%', f'transform:{d(0, 7)};{E}'),
               ('73%,78%', f'transform:{d(0, 2.4)};{E}'), ('91%', f'opacity:1;transform:{d(0, -6)}'), ('93%,100%', f'opacity:0;transform:{d(0, -6.6)}'))
-    css += f'.sky{{animation:cs {T}s linear infinite}}.stop{{opacity:0;animation:cr {T}s linear infinite}}\n'
+    css += f'.sky{{opacity:.3;animation:cs {T}s linear infinite}}.stop{{opacity:0;animation:cr {T}s linear infinite}}\n'
     css += kf('cs', ('0%,20%', 'opacity:.34'), ('22%,29%', 'opacity:.05'), ('31%,42%', 'opacity:.34'), ('44%,57%', 'opacity:0'), ('59%,77%', 'opacity:.34'), ('79%,86%', 'opacity:.05'), ('88%,100%', 'opacity:.34'))
     css += kf('cr', ('0%,43%', 'opacity:0'), ('45%,56%', 'opacity:1'), ('58%,100%', 'opacity:0'))
     css += f'.t1{{opacity:0;animation:t1 {T}s linear infinite}}.t2{{animation:t2 {T}s linear infinite}}.t3{{opacity:0;animation:cr {T}s linear infinite}}\n'

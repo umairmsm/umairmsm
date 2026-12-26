@@ -6,7 +6,7 @@
 <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="1080.0" cy="102.0" r="540.0"><stop offset="0" stop-color="#6CC9FF" stop-opacity=".24"/><stop offset="1" stop-color="#6CC9FF" stop-opacity="0"/></radialGradient>
 <radialGradient id="fg" gradientUnits="userSpaceOnUse" cx="1080.0" cy="102.0" r="576.0"><stop offset=".2" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
 <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="170"><rect width="1200" height="170" fill="url(#fg)"/></mask>
-<linearGradient id="shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <clipPath id="card"><rect x="1" y="1" width="1198" height="168" rx="16"/></clipPath>
 </defs>
 <style>

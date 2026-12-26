@@ -6,7 +6,7 @@
 <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="864.0" cy="312.0" r="540.0"><stop offset="0" stop-color="#6CC9FF" stop-opacity=".24"/><stop offset="1" stop-color="#6CC9FF" stop-opacity="0"/></radialGradient>
 <radialGradient id="fg" gradientUnits="userSpaceOnUse" cx="864.0" cy="312.0" r="576.0"><stop offset=".2" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
 <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="600"><rect width="1200" height="600" fill="url(#fg)"/></mask>
-<linearGradient id="shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <clipPath id="card"><rect x="1" y="1" width="1198" height="598" rx="16"/></clipPath>
 </defs>
 <style>
@@ -28,7 +28,7 @@
 @keyframes pa{0%{opacity:0;transform:translate(-241.1px,63.8px)}2%{opacity:1;transform:translate(-241.1px,63.8px);animation-timing-function:ease-in-out}7%{transform:translate(-175.8px,101.5px);animation-timing-function:ease-in-out}16%,21%{transform:translate(-60.3px,34.8px);animation-timing-function:ease-in-out}34%{opacity:1;transform:translate(150.7px,-87px)}36%,100%{opacity:0;transform:translate(165.8px,-95.7px)}}
 @keyframes pr{0%,28%{opacity:0;transform:translate(-200.9px,116px)}30%{opacity:1;transform:translate(-200.9px,116px);animation-timing-function:ease-in-out}43%,50%{opacity:1;transform:translate(-60.3px,34.8px);animation-timing-function:ease-in-out}56%{opacity:1;transform:translate(55.3px,101.5px);animation-timing-function:ease-in}60%,100%{opacity:0;transform:translate(70.3px,179.8px)}}
 @keyframes pb{0%,57%{opacity:0;transform:translate(-110.5px,139.2px)}59%{opacity:1;transform:translate(-110.5px,139.2px);animation-timing-function:ease-in-out}64%{transform:translate(-175.8px,101.5px);animation-timing-function:ease-in-out}73%,78%{transform:translate(-60.3px,34.8px);animation-timing-function:ease-in-out}91%{opacity:1;transform:translate(150.7px,-87px)}93%,100%{opacity:0;transform:translate(165.8px,-95.7px)}}
-.sky{animation:cs 12s linear infinite}.stop{opacity:0;animation:cr 12s linear infinite}
+.sky{opacity:.3;animation:cs 12s linear infinite}.stop{opacity:0;animation:cr 12s linear infinite}
 @keyframes cs{0%,20%{opacity:.34}22%,29%{opacity:.05}31%,42%{opacity:.34}44%,57%{opacity:0}59%,77%{opacity:.34}79%,86%{opacity:.05}88%,100%{opacity:.34}}
 @keyframes cr{0%,43%{opacity:0}45%,56%{opacity:1}58%,100%{opacity:0}}
 .t1{opacity:0;animation:t1 12s linear infinite}.t2{animation:t2 12s linear infinite}.t3{opacity:0;animation:cr 12s linear infinite}

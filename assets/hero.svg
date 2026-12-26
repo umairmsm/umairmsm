@@ -22,7 +22,7 @@
 @keyframes led{50%{opacity:.25}}
 .f{opacity:0;animation:foc 12s infinite}.f1{animation-delay:4s}.f2{animation-delay:8s}
 @keyframes foc{0%{opacity:0}3%,31%{opacity:1}34%,100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.f0{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pk,.out{animation:none!important}.f0{opacity:1}}
 </style>
 <g clip-path="url(#card)"><rect width="1200" height="460" fill="url(#bg)"/><rect width="1200" height="460" fill="url(#dots)"/>
 <path d="M0 0H18V460H0Z" fill="#E5383B"/><path d="M18 0H26V460H18Z" fill="#FFF3DC"/><path d="M76 48H298L288 82H66Z" fill="#E5383B"/><text class="m" x="182.0" y="71.3" font-size="18" fill="#FFFFFF" text-anchor="middle" font-weight="700" letter-spacing="1.5">COMMAND CENTER</text>

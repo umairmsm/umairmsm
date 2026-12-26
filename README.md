@@ -1,7 +1,9 @@
-<picture>
-  <source media="(max-width: 768px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Command Center: Mohomed Umair, Operations Support Specialist (L3). Agents send changes to a gate; approved changes reach production and a red one is stopped.">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/hero-mobile.svg">
+    <img src="assets/hero.svg" width="100%" alt="Command Center: Mohomed Umair, Operations Support Specialist (L3). Agents send changes to a gate; approved changes reach production and a red one is stopped.">
+  </picture>
+</p>
 
 <h1 align="center">Mohomed Umair</h1>
 
@@ -13,41 +15,49 @@
 
 <br>
 
-<picture>
-  <source media="(max-width: 768px)" srcset="assets/section-01-mobile.svg">
-  <img src="assets/section-01.svg" width="100%" alt="Section 01: Operator">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/section-01-mobile.svg">
+    <img src="assets/section-01.svg" width="100%" alt="Section 01: Operator">
+  </picture>
+</p>
 
 ## 01 · Operator
 
-<picture>
-  <source media="(max-width: 768px)" srcset="assets/operator-mobile.svg">
-  <img src="assets/operator.svg" width="100%" alt="Operator file for Mohomed Umair: role, day work, focus, education and UTC+5:30 coverage. The same details follow as text.">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/operator-mobile.svg">
+    <img src="assets/operator.svg" width="100%" alt="Operator file for Mohomed Umair: role, day work, focus, education and UTC+5:30 coverage. The same details follow as text.">
+  </picture>
+</p>
 
 - **Role:** Operations Support Specialist (L3)
 - **By day:** Azure, Microsoft 365, Sophos and hybrid-cloud infrastructure
 - **Focus:** building guardrails before AI agents get near production
 - **Availability:** open to global remote from UTC+5:30, with follow-the-sun cover for EU mornings and APAC
 
-| Education | Institution / awarding body | Year |
-|:--|:--|:--|
-| BSc Cyber Security | University of Gloucestershire | 2025 |
-| Level 5 Diploma in IT – Networking | Qualifi | 2023 |
+| Education | Awarded by |
+|:--|:--|
+| BSc Cyber Security (2025) | University of Gloucestershire |
+| Level 5 Diploma in IT – Networking (2023) | Qualifi |
 
 <br>
 
-<picture>
-  <source media="(max-width: 768px)" srcset="assets/section-02-mobile.svg">
-  <img src="assets/section-02.svg" width="100%" alt="Section 02: Arsenal">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/section-02-mobile.svg">
+    <img src="assets/section-02.svg" width="100%" alt="Section 02: Arsenal">
+  </picture>
+</p>
 
 ## 02 · Arsenal
 
-<picture>
-  <source media="(max-width: 768px)" srcset="assets/arsenal-mobile.svg">
-  <img src="assets/arsenal.svg" width="100%" alt="The stack in three groups: Identity and Cloud, Security and Endpoints, Systems and Automation. The same list follows as a table.">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/arsenal-mobile.svg">
+    <img src="assets/arsenal.svg" width="100%" alt="The stack in three groups: Identity and Cloud, Security and Endpoints, Systems and Automation. The same list follows as a table.">
+  </picture>
+</p>
 
 | Group | Tools |
 |:--|:--|
@@ -57,10 +67,12 @@
 
 <br>
 
-<picture>
-  <source media="(max-width: 768px)" srcset="assets/section-03-mobile.svg">
-  <img src="assets/section-03.svg" width="100%" alt="Section 03: Proof Database">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/section-03-mobile.svg">
+    <img src="assets/section-03.svg" width="100%" alt="Section 03: Proof Database">
+  </picture>
+</p>
 
 ## 03 · Proof Database
 
@@ -72,7 +84,7 @@ Public repositories. Read the code rather than take my word for it.
       <h3><a href="https://github.com/umairmsm/agent-loop-kit">agent-loop-kit</a></h3>
       <p>Autonomous multi-agent supervision loop. Builder agents code; Claude Code independently gates every commit.</p>
       <p><b>Focus:</b> independent review before a commit lands</p>
-      <p><b>Stack:</b> <code>Bash</code> <code>Python</code> <code>Git worktrees</code> <code>Claude Code</code></p>
+      <p><b>Stack:</b> <code>Bash</code> <code>Python</code> <code>Git&nbsp;worktrees</code> <code>Claude&nbsp;Code</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/umairmsm/wp-site-kit">wp-site-kit</a></h3>
@@ -86,7 +98,7 @@ Public repositories. Read the code rather than take my word for it.
       <h3><a href="https://github.com/umairmsm/agent-skills-kit">agent-skills-kit</a></h3>
       <p>Stack-based skill library and multi-agent context scaffolder for Claude Code and Antigravity.</p>
       <p><b>Focus:</b> one set of stack rules across agents</p>
-      <p><b>Stack:</b> <code>Bash</code> <code>POSIX sh</code> <code>Claude Code</code> <code>Antigravity</code></p>
+      <p><b>Stack:</b> <code>Bash</code> <code>POSIX&nbsp;sh</code> <code>Claude&nbsp;Code</code> <code>Antigravity</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/umairmsm/second-brain-kit">second-brain-kit</a></h3>
@@ -109,17 +121,21 @@ Also public: **n8n-gcp-deploy**, low-cost n8n on Google Cloud Platform that stay
 
 <br>
 
-<picture>
-  <source media="(max-width: 768px)" srcset="assets/section-04-mobile.svg">
-  <img src="assets/section-04.svg" width="100%" alt="Section 04: Guardrails">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/section-04-mobile.svg">
+    <img src="assets/section-04.svg" width="100%" alt="Section 04: Guardrails">
+  </picture>
+</p>
 
 ## 04 · Guardrails
 
-<picture>
-  <source media="(max-width: 768px)" srcset="assets/guardrails-mobile.svg">
-  <img src="assets/guardrails.svg" width="100%" alt="A change passes four gates in order: review gates, scoped permissions, audit logging and customer-data exclusions. Agent access comes last.">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/guardrails-mobile.svg">
+    <img src="assets/guardrails.svg" width="100%" alt="A change passes four gates in order: review gates, scoped permissions, audit logging and customer-data exclusions. Agent access comes last.">
+  </picture>
+</p>
 
 These come before agent access, not after an incident.
 
@@ -134,10 +150,12 @@ Small, scoped changes. Verify before merge.
 
 <br>
 
-<picture>
-  <source media="(max-width: 768px)" srcset="assets/section-05-mobile.svg">
-  <img src="assets/section-05.svg" width="100%" alt="Section 05: Roadmap">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/section-05-mobile.svg">
+    <img src="assets/section-05.svg" width="100%" alt="Section 05: Roadmap">
+  </picture>
+</p>
 
 ## 05 · Roadmap
 
@@ -157,14 +175,16 @@ Open work from my public repos. No dates, and nothing here is finished yet.
 
 <br>
 
-<picture>
-  <source media="(max-width: 768px)" srcset="assets/section-06-mobile.svg">
-  <img src="assets/section-06.svg" width="100%" alt="Section 06: Connect">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/section-06-mobile.svg">
+    <img src="assets/section-06.svg" width="100%" alt="Section 06: Connect">
+  </picture>
+</p>
 
 ## 06 · Connect
 
-Open to global remote work. LinkedIn is the best place to reach me.
+Open to global remote work. Reach me on LinkedIn.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohomedumair"><img src="assets/connect-linkedin.svg" width="320" alt="Connect with Mohomed Umair on LinkedIn"></a>
@@ -174,7 +194,9 @@ Open to global remote work. LinkedIn is the best place to reach me.
 
 <br>
 
-<picture>
-  <source media="(max-width: 768px)" srcset="assets/footer-mobile.svg">
-  <img src="assets/footer.svg" width="100%" alt="Transmission end. Small changes. Verify before merge.">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/footer-mobile.svg">
+    <img src="assets/footer.svg" width="100%" alt="Transmission end. Small changes. Verify before merge.">
+  </picture>
+</p>

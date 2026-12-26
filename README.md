@@ -1,137 +1,180 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Animated terminal reading Mohomed Umair, Operations Support Specialist (L3). Four guardrails are checked off: review gates, scoped permissions, audit logging and customer-data exclusions. Beside them, a build, review, verify, merge loop circles a shield.">
-</p>
+<picture>
+  <source media="(max-width: 768px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Command Center: Mohomed Umair, Operations Support Specialist (L3). Agents send changes to a gate; approved changes reach production and a red one is stopped.">
+</picture>
 
-<h1 align="center">Hi 👋, I'm Mohomed Umair</h1>
-
-<h3 align="center">Operations Support Specialist (L3)</h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohomedumair"><img src="https://img.shields.io/badge/LinkedIn-Mohomed_Umair-0A66C2?style=for-the-badge" height="28" alt="LinkedIn: Mohomed Umair"></a>
-  <img src="https://img.shields.io/badge/Open_to-global_remote-0E7490?style=for-the-badge" height="28" alt="Open to global remote">
-  <img src="https://img.shields.io/badge/Timezone-UTC%2B5%3A30-B45309?style=for-the-badge" height="28" alt="Timezone: UTC+5:30">
-</p>
+<h1 align="center">Mohomed Umair</h1>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=22D3EE&center=true&vCenter=true&width=640&height=44&lines=Operations+Support+Specialist+%28L3%29;Microsoft+365+%C2%B7+Entra+ID+%C2%B7+Sophos;I+build+the+guardrails+before+agents+touch+production">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=0E7490&center=true&vCenter=true&width=640&height=44&lines=Operations+Support+Specialist+%28L3%29;Microsoft+365+%C2%B7+Entra+ID+%C2%B7+Sophos;I+build+the+guardrails+before+agents+touch+production" width="640" alt="Operations Support Specialist (L3). Microsoft 365, Entra ID, Sophos. I build the guardrails before agents touch production.">
-  </picture>
+  <b>Operations Support Specialist (L3)</b><br>
+  Azure, Microsoft 365, Sophos and hybrid-cloud infrastructure by day.<br>
+  I build the guardrails before letting AI agents near production.
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<br>
 
-<h2 align="center">🚀 About me</h2>
+<picture>
+  <source media="(max-width: 768px)" srcset="assets/section-01-mobile.svg">
+  <img src="assets/section-01.svg" width="100%" alt="Section 01: Operator">
+</picture>
 
-- ☁️ **By day:** Azure, Microsoft 365, Sophos and hybrid-cloud infrastructure
-- 🛡️ **In public:** I build the guardrails before letting AI agents near production
-- 🌍 **Open to global remote:** UTC+5:30, with follow-the-sun cover for EU mornings and APAC
-- 🤝 **Say hello:** [LinkedIn](https://www.linkedin.com/in/mohomedumair)
+## 01 · Operator
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<picture>
+  <source media="(max-width: 768px)" srcset="assets/operator-mobile.svg">
+  <img src="assets/operator.svg" width="100%" alt="Operator file for Mohomed Umair: role, day work, focus, education and UTC+5:30 coverage. The same details follow as text.">
+</picture>
 
-<h2 align="center">🧰 Tech stack</h2>
+- **Role:** Operations Support Specialist (L3)
+- **By day:** Azure, Microsoft 365, Sophos and hybrid-cloud infrastructure
+- **Focus:** building guardrails before AI agents get near production
+- **Availability:** open to global remote from UTC+5:30, with follow-the-sun cover for EU mornings and APAC
 
-<h4 align="center">☁️ Identity &amp; Cloud</h4>
+| Education | Institution / awarding body | Year |
+|:--|:--|:--|
+| BSc Cyber Security | University of Gloucestershire | 2025 |
+| Level 5 Diploma in IT – Networking | Qualifi | 2023 |
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=azure" height="48" align="middle" alt="Azure">
-  <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge" height="32" align="middle" alt="Microsoft 365">
-  <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0067B8?style=for-the-badge" height="32" align="middle" alt="Microsoft Entra ID">
-</p>
+<br>
 
-<h4 align="center">🔐 Security &amp; Endpoints</h4>
+<picture>
+  <source media="(max-width: 768px)" srcset="assets/section-02-mobile.svg">
+  <img src="assets/section-02.svg" width="100%" alt="Section 02: Arsenal">
+</picture>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=windows" height="48" align="middle" alt="Windows">
-  <img src="https://img.shields.io/badge/Sophos-005BC8?style=for-the-badge" height="32" align="middle" alt="Sophos">
-</p>
+## 02 · Arsenal
 
-<h4 align="center">⚙️ Systems &amp; Automation</h4>
+<picture>
+  <source media="(max-width: 768px)" srcset="assets/arsenal-mobile.svg">
+  <img src="assets/arsenal.svg" width="100%" alt="The stack in three groups: Identity and Cloud, Security and Endpoints, Systems and Automation. The same list follows as a table.">
+</picture>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,docker,wordpress" height="48" align="middle" alt="Linux, Docker, WordPress">
-  <img src="https://img.shields.io/badge/n8n-C2255C?style=for-the-badge&logo=n8n&logoColor=white" height="32" align="middle" alt="n8n">
-</p>
+| Group | Tools |
+|:--|:--|
+| **Identity & Cloud** | Microsoft 365, Microsoft Entra ID, Azure |
+| **Security & Endpoints** | Sophos, Windows |
+| **Systems & Automation** | Linux, Docker, n8n, WordPress |
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<br>
 
-<h2 align="center">🧪 What I build in public</h2>
+<picture>
+  <source media="(max-width: 768px)" srcset="assets/section-03-mobile.svg">
+  <img src="assets/section-03.svg" width="100%" alt="Section 03: Proof Database">
+</picture>
 
-<table align="center">
+## 03 · Proof Database
+
+Public repositories. Read the code rather than take my word for it.
+
+<table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔁 <a href="https://github.com/umairmsm/agent-loop-kit">agent-loop-kit</a></h3>
+      <h3><a href="https://github.com/umairmsm/agent-loop-kit">agent-loop-kit</a></h3>
       <p>Autonomous multi-agent supervision loop. Builder agents code; Claude Code independently gates every commit.</p>
+      <p><b>Focus:</b> independent review before a commit lands</p>
+      <p><b>Stack:</b> <code>Bash</code> <code>Python</code> <code>Git worktrees</code> <code>Claude Code</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/umairmsm/wp-site-kit">wp-site-kit</a></h3>
+      <h3><a href="https://github.com/umairmsm/wp-site-kit">wp-site-kit</a></h3>
       <p>WordPress from an empty folder to production: skills, a starter and read-only reviewers for Claude Code and AGENTS.md agents.</p>
+      <p><b>Focus:</b> a repeatable, stage-gated site build</p>
+      <p><b>Stack:</b> <code>WordPress</code> <code>PHP</code> <code>DDEV</code> <code>Playwright</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧩 <a href="https://github.com/umairmsm/agent-skills-kit">agent-skills-kit</a></h3>
+      <h3><a href="https://github.com/umairmsm/agent-skills-kit">agent-skills-kit</a></h3>
       <p>Stack-based skill library and multi-agent context scaffolder for Claude Code and Antigravity.</p>
+      <p><b>Focus:</b> one set of stack rules across agents</p>
+      <p><b>Stack:</b> <code>Bash</code> <code>POSIX sh</code> <code>Claude Code</code> <code>Antigravity</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/umairmsm/second-brain-kit">second-brain-kit</a></h3>
+      <h3><a href="https://github.com/umairmsm/second-brain-kit">second-brain-kit</a></h3>
       <p>Hardened multi-agent PARA second brain for Claude Code, Antigravity and Hermes AI.</p>
+      <p><b>Focus:</b> shared notes, with no shell access for the chat assistant</p>
+      <p><b>Stack:</b> <code>Markdown</code> <code>Python</code> <code>Hermes</code></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🐧 <a href="https://github.com/umairmsm/wsl2-devbox">wsl2-devbox</a></h3>
-      <p>Reproducible WSL2 + Docker + DDEV development environment installed off the system drive: scripted, idempotent, verifiable.</p>
+      <h3><a href="https://github.com/umairmsm/wsl2-devbox">wsl2-devbox</a></h3>
+      <p>Reproducible WSL2 + Docker + DDEV development environment installed off the system drive.</p>
+      <p><b>Focus:</b> scripted, idempotent, verifiable setup</p>
+      <p><b>Stack:</b> <code>PowerShell</code> <code>Bash</code> <code>WSL2</code> <code>Docker</code> <code>DDEV</code></p>
     </td>
   </tr>
 </table>
 
-<p align="center">Also public: <b>n8n-gcp-deploy</b>, low-cost n8n on Google Cloud Platform that stays cheap and maintainable.</p>
+Also public: **n8n-gcp-deploy**, low-cost n8n on Google Cloud Platform that stays cheap and maintainable.
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<br>
 
-<h2 align="center">🛡️ How I work</h2>
+<picture>
+  <source media="(max-width: 768px)" srcset="assets/section-04-mobile.svg">
+  <img src="assets/section-04.svg" width="100%" alt="Section 04: Guardrails">
+</picture>
 
-<p align="center"><b>These come before agent access, not after an incident.</b></p>
+## 04 · Guardrails
 
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">🚦 <b>Review gates</b><br>Changes get an independent check before they land.</td>
-    <td width="50%" valign="top">🔑 <b>Scoped permissions</b><br>Agents get the access the task needs and no more.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">📜 <b>Audit logging</b><br>What an agent did can be traced afterwards.</td>
-    <td width="50%" valign="top">🚫 <b>Customer-data exclusions</b><br>Customer data is kept out of an agent's reach.</td>
-  </tr>
-</table>
+<picture>
+  <source media="(max-width: 768px)" srcset="assets/guardrails-mobile.svg">
+  <img src="assets/guardrails.svg" width="100%" alt="A change passes four gates in order: review gates, scoped permissions, audit logging and customer-data exclusions. Agent access comes last.">
+</picture>
 
-<p align="center">Small, scoped changes. Verify before merge.</p>
+These come before agent access, not after an incident.
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+| Guardrail | What it means |
+|:--|:--|
+| **Review gates** | Changes get an independent check before they land. |
+| **Scoped permissions** | Agents get the access the task needs and no more. |
+| **Audit logging** | What an agent did can be traced afterwards. |
+| **Customer-data exclusions** | Customer data is kept out of an agent's reach. |
 
-<h2 align="center">🎓 Education</h2>
+Small, scoped changes. Verify before merge.
+
+<br>
+
+<picture>
+  <source media="(max-width: 768px)" srcset="assets/section-05-mobile.svg">
+  <img src="assets/section-05.svg" width="100%" alt="Section 05: Roadmap">
+</picture>
+
+## 05 · Roadmap
+
+Open work from my public repos. No dates, and nothing here is finished yet.
+
+**agent-loop-kit: more gates, more ways to be told**
+- [ ] Gate presets for [Python (Ruff)](https://github.com/umairmsm/agent-loop-kit/issues/2), [TypeScript/JavaScript (Biome)](https://github.com/umairmsm/agent-loop-kit/issues/1) and [Rust (Clippy and cargo test)](https://github.com/umairmsm/agent-loop-kit/issues/3)
+- [ ] Webhook notifiers for [Slack](https://github.com/umairmsm/agent-loop-kit/issues/5) and [Discord](https://github.com/umairmsm/agent-loop-kit/issues/4)
+
+**agent-skills-kit: wider stack coverage**
+- [ ] [FastAPI + PostgreSQL stack profile](https://github.com/umairmsm/agent-skills-kit/issues/1)
+- [ ] [Windows / PowerShell setup guide](https://github.com/umairmsm/agent-skills-kit/issues/5)
+
+**second-brain-kit: safer connections**
+- [ ] [Read-only Obsidian vault MCP server template](https://github.com/umairmsm/second-brain-kit/issues/2)
+- [ ] [Migration guide from Notion and Apple Notes](https://github.com/umairmsm/second-brain-kit/issues/5)
+
+<br>
+
+<picture>
+  <source media="(max-width: 768px)" srcset="assets/section-06-mobile.svg">
+  <img src="assets/section-06.svg" width="100%" alt="Section 06: Connect">
+</picture>
+
+## 06 · Connect
+
+Open to global remote work. LinkedIn is the best place to reach me.
 
 <p align="center">
-  <b>BSc Cyber Security</b><br>University of Gloucestershire (2025)
+  <a href="https://www.linkedin.com/in/mohomedumair"><img src="assets/connect-linkedin.svg" width="320" alt="Connect with Mohomed Umair on LinkedIn"></a>
 </p>
 
-<p align="center">
-  <b>Qualifi Level 5 Diploma in IT – Networking</b><br>2023
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/mohomedumair">linkedin.com/in/mohomedumair</a></p>
 
-<!--
-CONTRIBUTION SNAKE: hidden until its images exist.
-1. After merging, run Actions > "Contribution snake" > Run workflow.
-2. Check that the "output" branch now holds snake-dark.svg and snake-light.svg.
-3. Delete this comment's opening and closing lines and these steps, keeping the block below.
+<br>
 
-<h2 align="center">🐍 Contributions</h2>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/umairmsm/umairmsm/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/umairmsm/umairmsm/output/snake-light.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph">
-  </picture>
-</p>
--->
+<picture>
+  <source media="(max-width: 768px)" srcset="assets/footer-mobile.svg">
+  <img src="assets/footer.svg" width="100%" alt="Transmission end. Small changes. Verify before merge.">
+</picture>

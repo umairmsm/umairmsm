@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 140" width="600" height="140" role="img" aria-labelledby="t d">
+<title id="t">05 Roadmap</title>
+<desc id="d">Section banner 5 of 6. A six-stop route line marks stop 5.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071226"/><stop offset="1" stop-color="#12294A"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#6CC9FF" fill-opacity=".13"/></pattern>
+<clipPath id="card"><rect x="1" y="1" width="598" height="138" rx="14"/></clipPath></defs>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:800}
+.now{transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out infinite}
+.run{animation:run 5s ease-in-out infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.9}80%,100%{transform:scale(2.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.now{opacity:0}}
+</style>
+<g clip-path="url(#card)"><rect width="600" height="140" fill="url(#bg)"/><rect width="600" height="140" fill="url(#dots)"/>
+<path d="M0 0H130L96 140H0Z" fill="#FFF3DC"/><path d="M140 0H154L120 140H106Z" fill="#E5383B"/><text class="s" x="55" y="92" font-size="62" fill="#0B1B33" text-anchor="middle" >05</text>
+<text class="s" x="170" y="58" font-size="46" fill="#FFF3DC" letter-spacing="1">ROADMAP</text>
+<text class="m" x="168" y="90" font-size="20.5" fill="#6CC9FF" >Open work from real issues</text>
+<path d="M168 116H560" stroke="#2A4A75" stroke-width="4"/><path d="M168 116H481.6" stroke="#6CC9FF" stroke-width="4"/><circle cx="168.0" cy="116" r="6" fill="#6CC9FF" stroke="#6CC9FF" stroke-width="3"/><circle cx="246.4" cy="116" r="6" fill="#6CC9FF" stroke="#6CC9FF" stroke-width="3"/><circle cx="324.8" cy="116" r="6" fill="#6CC9FF" stroke="#6CC9FF" stroke-width="3"/><circle cx="403.20000000000005" cy="116" r="6" fill="#6CC9FF" stroke="#6CC9FF" stroke-width="3"/><circle class="now" cx="481.6" cy="116" r="8" fill="none" stroke="#E5383B" stroke-width="3"/><circle cx="481.6" cy="116" r="8" fill="#E5383B" stroke="#FFF3DC" stroke-width="3"/><circle cx="560.0" cy="116" r="6" fill="#0B1B33" stroke="#2A4A75" stroke-width="3"/></g>
+<rect x="1.5" y="1.5" width="597" height="137" rx="14" fill="none" stroke="#2A4A75" stroke-width="3"/>
+</svg>

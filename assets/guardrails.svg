@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-labelledby="t d">
+<title id="t">Guardrails: four checks before agent access</title>
+<desc id="d">A change passes four gates in order: review gates, scoped permissions, audit logging and customer-data exclusions. Agent access comes last.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071226"/><stop offset="1" stop-color="#12294A"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#6CC9FF" fill-opacity=".13"/></pattern>
+<clipPath id="card"><rect x="1" y="1" width="1198" height="308" rx="14"/></clipPath></defs>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:800}
+.pkt{animation:pk 10s ease-in-out infinite}
+@keyframes pk{0%{transform:translateX(0);opacity:0}4%{opacity:1}14%,20%{transform:translateX(100px)}34%,40%{transform:translateX(334px)}54%,60%{transform:translateX(568px)}74%,80%{transform:translateX(802px)}94%{transform:translateX(985px);opacity:1}100%{transform:translateX(985px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#card)"><rect width="1200" height="310" fill="url(#bg)"/><rect width="1200" height="310" fill="url(#dots)"/>
+<text class="m" x="40" y="48" font-size="20" fill="#6CC9FF" letter-spacing="1">IN THIS ORDER: GUARDRAILS FIRST, AGENT ACCESS LAST</text>
+<path d="M40 150H1010" stroke="#2A4A75" stroke-width="5"/><path d="M1010 150H1050" stroke="#6CC9FF" stroke-width="5"/><circle class="pkt" cx="50" cy="150" r="11" fill="#FFF3DC"/><g class="g g0"><path d="M116 92V208M184 92V208" stroke="#FFF3DC" stroke-width="8" stroke-linecap="round"/><path d="M116 104H184" stroke="#E5383B" stroke-width="10"/></g><text class="m" x="150" y="250" font-size="20" fill="#FFF3DC" text-anchor="middle" font-weight="700">REVIEW</text>
+<text class="m" x="150" y="276" font-size="20" fill="#FFF3DC" text-anchor="middle" font-weight="700">GATES</text>
+<g class="g g1"><path d="M350 92V208M418 92V208" stroke="#FFF3DC" stroke-width="8" stroke-linecap="round"/><path d="M350 104H418" stroke="#E5383B" stroke-width="10"/></g><text class="m" x="384" y="250" font-size="20" fill="#FFF3DC" text-anchor="middle" font-weight="700">SCOPED</text>
+<text class="m" x="384" y="276" font-size="20" fill="#FFF3DC" text-anchor="middle" font-weight="700">PERMISSIONS</text>
+<g class="g g2"><path d="M584 92V208M652 92V208" stroke="#FFF3DC" stroke-width="8" stroke-linecap="round"/><path d="M584 104H652" stroke="#E5383B" stroke-width="10"/></g><text class="m" x="618" y="250" font-size="20" fill="#FFF3DC" text-anchor="middle" font-weight="700">AUDIT</text>
+<text class="m" x="618" y="276" font-size="20" fill="#FFF3DC" text-anchor="middle" font-weight="700">LOGGING</text>
+<g class="g g3"><path d="M818 92V208M886 92V208" stroke="#FFF3DC" stroke-width="8" stroke-linecap="round"/><path d="M818 104H886" stroke="#E5383B" stroke-width="10"/></g><text class="m" x="852" y="250" font-size="20" fill="#FFF3DC" text-anchor="middle" font-weight="700">CUSTOMER-DATA</text>
+<text class="m" x="852" y="276" font-size="20" fill="#FFF3DC" text-anchor="middle" font-weight="700">EXCLUSIONS</text>
+<g transform="translate(1106 148) scale(1)"><path d="M0-50L42-34V0C42 28 24 46 0 56C-24 46-42 28-42 0V-34Z" fill="#0B1B33" stroke="#FFF3DC" stroke-width="5" stroke-linejoin="round"/><path d="M-18 2L-5 16L20-14" fill="none" stroke="#6CC9FF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text class="m" x="1106" y="250" font-size="20" fill="#6CC9FF" text-anchor="middle" font-weight="700">AGENT</text>
+<text class="m" x="1106" y="276" font-size="20" fill="#6CC9FF" text-anchor="middle" font-weight="700">ACCESS</text>
+</g>
+<rect x="1.5" y="1.5" width="1197" height="307" rx="14" fill="none" stroke="#2A4A75" stroke-width="3"/>
+</svg>

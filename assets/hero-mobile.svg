@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 740" width="600" height="740" role="img" aria-labelledby="t d">
+<title id="t">Command Center: Mohomed Umair, Operations Support Specialist (L3)</title>
+<desc id="d">Three agent nodes send changes to a shield-shaped gate. Approved changes continue to a production rack; one red change is stopped at the gate.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071226"/><stop offset="1" stop-color="#12294A"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#6CC9FF" fill-opacity=".13"/></pattern>
+<clipPath id="card"><rect x="1" y="1" width="598" height="738" rx="14"/></clipPath></defs>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:800}
+.flow{animation:flow 1.6s linear infinite}
+.pk,.out{opacity:0}
+@supports (offset-path:path("M0 0H1")){.pk{animation:in 6s linear infinite}.out{animation:go 6s linear infinite}}
+.p2{animation-delay:2s!important}.bad{animation-name:stop!important}.p3{animation-delay:4s!important}
+.q1{animation-delay:1.8s!important}.q3{animation-delay:5.8s!important}
+.halo{transform-origin:260px 150px;animation:halo 3s ease-in-out infinite}
+.led{animation:led 2.4s steps(1) infinite}.l1{animation-delay:.6s}.l2{animation-delay:1.3s}
+@keyframes flow{to{stroke-dashoffset:-38}}
+@keyframes in{0%{offset-distance:12%;opacity:0}4%{opacity:1}28%{offset-distance:78%;opacity:1}30%,100%{offset-distance:80%;opacity:0}}
+@keyframes stop{0%{offset-distance:12%;opacity:0}4%{opacity:1}22%,36%{offset-distance:56%;opacity:1}42%,100%{offset-distance:56%;opacity:0}}
+@keyframes go{0%{offset-distance:26%;opacity:0}3%{opacity:1}20%{offset-distance:94%;opacity:1}23%,100%{offset-distance:100%;opacity:0}}
+@keyframes halo{50%{transform:scale(1.12);opacity:.25}}
+@keyframes led{50%{opacity:.25}}
+.f{opacity:0;animation:foc 12s infinite}.f1{animation-delay:4s}.f2{animation-delay:8s}
+@keyframes foc{0%{opacity:0}3%,31%{opacity:1}34%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.f0{opacity:1}}
+</style>
+<g clip-path="url(#card)"><rect width="600" height="740" fill="url(#bg)"/><rect width="600" height="740" fill="url(#dots)"/>
+<path d="M0 0H600V12H0Z" fill="#E5383B"/><path d="M0 12H600V18H0Z" fill="#FFF3DC"/><path d="M44 48H304L294 88H34Z" fill="#E5383B"/><text class="m" x="169.0" y="75.7" font-size="22" fill="#FFFFFF" text-anchor="middle" font-weight="700" letter-spacing="1.5">COMMAND CENTER</text>
+<text class="s" x="32" y="170" font-size="84" fill="#FFF3DC" letter-spacing="1">MOHOMED</text>
+<text class="s" x="32" y="252" font-size="84" fill="#FFF3DC" letter-spacing="1">UMAIR</text>
+<path d="M34 280H566" stroke="#2A4A75" stroke-width="3"/><path d="M34 280H134" stroke="#E5383B" stroke-width="6"/><text class="s" x="34" y="326" font-size="29" fill="#6CC9FF" >Operations Support Specialist (L3)</text>
+<text class="m f f0" x="34" y="374" font-size="25" fill="#FFF3DC" >&gt; Azure / Microsoft 365 / Sophos</text>
+<text class="m f f1" x="34" y="374" font-size="25" fill="#FFF3DC" >&gt; Hybrid-cloud infrastructure</text>
+<text class="m f f2" x="34" y="374" font-size="25" fill="#FFF3DC" >&gt; Guardrails before AI agents</text>
+<g transform="translate(28 396) scale(1)">
+<path d="M40 50C130 50 140 150 232 150" fill="none" stroke="#2A4A75" stroke-width="4"/>
+<path d="M40 150H232" fill="none" stroke="#2A4A75" stroke-width="4"/>
+<path d="M40 250C130 250 140 150 232 150" fill="none" stroke="#2A4A75" stroke-width="4"/>
+<path d="M288 150H470" stroke="#6CC9FF" stroke-width="4" stroke-dasharray="10 9" class="flow"/>
+<rect x="8" y="24" width="58" height="52" rx="10" fill="#0B1B33" stroke="#6CC9FF" stroke-width="3"/><circle cx="28" cy="50" r="4.5" fill="#6CC9FF"/><circle cx="46" cy="50" r="4.5" fill="#6CC9FF"/>
+<rect x="8" y="124" width="58" height="52" rx="10" fill="#0B1B33" stroke="#6CC9FF" stroke-width="3"/><circle cx="28" cy="150" r="4.5" fill="#6CC9FF"/><circle cx="46" cy="150" r="4.5" fill="#6CC9FF"/>
+<rect x="8" y="224" width="58" height="52" rx="10" fill="#0B1B33" stroke="#6CC9FF" stroke-width="3"/><circle cx="28" cy="250" r="4.5" fill="#6CC9FF"/><circle cx="46" cy="250" r="4.5" fill="#6CC9FF"/>
+<circle class="pk p1" r="8" fill="#FFF3DC" style="offset-path:path('M40 50C130 50 140 150 232 150')"/>
+<circle class="pk p2 bad" r="8" fill="#E5383B" style="offset-path:path('M40 150H232')"/>
+<circle class="pk p3" r="8" fill="#FFF3DC" style="offset-path:path('M40 250C130 250 140 150 232 150')"/>
+<circle class="out q1" r="8" fill="#FFF3DC" style="offset-path:path('M288 150H440')"/>
+<circle class="out q3" r="8" fill="#FFF3DC" style="offset-path:path('M288 150H440')"/>
+<path d="M260 14V70M260 230V286" stroke="#E5383B" stroke-width="10" stroke-linecap="round"/><circle class="halo" cx="260" cy="150" r="78" fill="none" stroke="#6CC9FF" stroke-width="2"/><circle cx="260" cy="150" r="70" fill="#071226" stroke="#2A4A75" stroke-width="3"/><g transform="translate(260 148) scale(0.85)"><path d="M0-50L42-34V0C42 28 24 46 0 56C-24 46-42 28-42 0V-34Z" fill="#0B1B33" stroke="#FFF3DC" stroke-width="5" stroke-linejoin="round"/><path d="M-18 2L-5 16L20-14" fill="none" stroke="#6CC9FF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="444" y="98" width="96" height="30" rx="5" fill="#0B1B33" stroke="#FFF3DC" stroke-width="3"/><circle class="led l0" cx="462" cy="113" r="4.5" fill="#6CC9FF"/><path d="M478 113H524" stroke="#FFF3DC" stroke-width="3" stroke-opacity=".6"/>
+<rect x="444" y="136" width="96" height="30" rx="5" fill="#0B1B33" stroke="#FFF3DC" stroke-width="3"/><circle class="led l1" cx="462" cy="151" r="4.5" fill="#6CC9FF"/><path d="M478 151H524" stroke="#FFF3DC" stroke-width="3" stroke-opacity=".6"/>
+<rect x="444" y="174" width="96" height="30" rx="5" fill="#0B1B33" stroke="#FFF3DC" stroke-width="3"/><circle class="led l2" cx="462" cy="189" r="4.5" fill="#6CC9FF"/><path d="M478 189H524" stroke="#FFF3DC" stroke-width="3" stroke-opacity=".6"/>
+</g><text class="m" x="68" y="702" font-size="22" fill="#B9C9DE" text-anchor="middle" letter-spacing="1">AGENTS</text>
+<text class="m" x="288" y="716" font-size="22" fill="#B9C9DE" text-anchor="middle" letter-spacing="1">GATE</text>
+<text class="m" x="512" y="642" font-size="22" fill="#B9C9DE" text-anchor="middle" letter-spacing="1">PRODUCTION</text>
+</g>
+<rect x="1.5" y="1.5" width="597" height="737" rx="14" fill="none" stroke="#2A4A75" stroke-width="3"/>
+</svg>

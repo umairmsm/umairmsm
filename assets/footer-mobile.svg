@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" width="600" height="230" role="img" aria-labelledby="t d">
+<title id="t">Transmission end</title>
+<desc id="d">Footer. A signal line settles flat between the words Transmission end and Verify before merge.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071226"/><stop offset="1" stop-color="#12294A"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#6CC9FF" fill-opacity=".13"/></pattern>
+<clipPath id="card"><rect x="1" y="1" width="598" height="228" rx="14"/></clipPath></defs>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:800}
+.sig{stroke-dasharray:120 1200;animation:sig 6s linear infinite}
+@keyframes sig{from{stroke-dashoffset:120}to{stroke-dashoffset:-1200}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.sig{opacity:0}}
+</style>
+<g clip-path="url(#card)"><rect width="600" height="230" fill="url(#bg)"/><rect width="600" height="230" fill="url(#dots)"/>
+<text class="s" x="300.0" y="58" font-size="36" fill="#FFF3DC" text-anchor="middle" letter-spacing="6">TRANSMISSION END</text>
+<path d="M0 120H240.0L256.0 92L276.0 148L296.0 80L316.0 142L332.0 108L344.0 120H600" fill="none" stroke="#2A4A75" stroke-width="4" stroke-linejoin="round"/><path class="sig" d="M0 120H240.0L256.0 92L276.0 148L296.0 80L316.0 142L332.0 108L344.0 120H600" fill="none" stroke="#6CC9FF" stroke-width="5" stroke-linejoin="round"/><text class="m" x="300.0" y="186" font-size="23" fill="#6CC9FF" text-anchor="middle" letter-spacing="1">SMALL CHANGES. VERIFY BEFORE MERGE.</text>
+<path d="M0 216H600V223H0Z" fill="#FFF3DC"/><path d="M0 223H600V230H0Z" fill="#E5383B"/></g>
+<rect x="1.5" y="1.5" width="597" height="227" rx="14" fill="none" stroke="#2A4A75" stroke-width="3"/>
+</svg>

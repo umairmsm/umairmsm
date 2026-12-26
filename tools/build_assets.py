@@ -152,8 +152,8 @@ def estate():
     draw('estate',1200,540,(170,140),(600,170),(1030,140),[(140,390),(370,415),(600,425),(830,415),(1060,390)],(24,25,21),22)
     draw('estate-mobile',600,660,(112,120),(300,255),(480,120),[(66,490),(183,530),(300,545),(417,530),(534,490)],(17,20,13.5),27)
 
-def wrap(name,w,h,title,body,rx=14,bar=True):
-    s=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-labelledby="t">
+def wrap(name,w,h,title,body,rx=14,gap=0):  # gap: empty space below, GitHub strips margins
+    s=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h+gap}" width="{w}" height="{h+gap}" role="img" aria-labelledby="t">
 <title id="t">{esc(title)}</title>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset=".5" stop-color="{NAVY}"/><stop offset="1" stop-color="{SLATE}"/></linearGradient><clipPath id="c"><rect x="1" y="1" width="{w-2}" height="{h-2}" rx="{rx}"/></clipPath></defs>
 <g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="url(#bg)"/>
@@ -179,7 +179,7 @@ def cards():
         b=f'<rect width="792" height="10" fill="{GREEN}"/>'+base(g,2.75)+fn(g)+text(40,86,n,42)
         for k,l in enumerate(ls): b+=text(40,146+k*38,l,29,WHITE,' style="font-weight:500"')
         b+=f'<rect x="40" y="232" width="{len(lang)*17+44}" height="46" rx="23" fill="{STEEL}"/>'+text(62,263,lang,25)
-        wrap('card-'+n,792,320,f'{n}: {" ".join(ls)}. {lang}.',b,18)
+        wrap('card-'+n,792,320,f'{n}: {" ".join(ls)}. {lang}.',b,18,16)
 
 FLOW=[('Agent proposes',console),('Review gate',gate),('Scoped access',scoped),('No customer data',excl),('Audit log',log),('Production',racks)]
 def flow():

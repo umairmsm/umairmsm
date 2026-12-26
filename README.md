@@ -102,10 +102,10 @@ I'm **Mohomed Umair**, an L3 Infrastructure & Network Engineer. **I keep a multi
 </p>
 
 <p align="center">
-  <a href="https://github.com/umairmsm/wsl2-devbox"><img src="assets/card-wsl2-devbox.svg" width="396" alt="wsl2-devbox: one command builds it, 21 checks prove it"></a>
-  <a href="https://github.com/umairmsm/agent-loop-kit"><img src="assets/card-agent-loop-kit.svg" width="396" alt="agent-loop-kit: every agent commit goes through a gate"></a>
-  <a href="https://github.com/umairmsm/second-brain-kit"><img src="assets/card-second-brain-kit.svg" width="396" alt="second-brain-kit: an always-on assistant with no shell access"></a>
-  <a href="https://github.com/umairmsm/agent-skills-kit"><img src="assets/card-agent-skills-kit.svg" width="396" alt="agent-skills-kit: skills matched to your stack"></a>
+  <a href="https://github.com/umairmsm/wsl2-devbox"><img src="assets/card-wsl2-devbox.svg" width="380" vspace="4" alt="wsl2-devbox: one command builds it, 21 checks prove it"></a>
+  <a href="https://github.com/umairmsm/agent-loop-kit"><img src="assets/card-agent-loop-kit.svg" width="380" vspace="4" alt="agent-loop-kit: every agent commit goes through a gate"></a>
+  <a href="https://github.com/umairmsm/second-brain-kit"><img src="assets/card-second-brain-kit.svg" width="380" vspace="4" alt="second-brain-kit: an always-on assistant with no shell access"></a>
+  <a href="https://github.com/umairmsm/agent-skills-kit"><img src="assets/card-agent-skills-kit.svg" width="380" vspace="4" alt="agent-skills-kit: skills matched to your stack"></a>
 </p>
 
 **Infrastructure**

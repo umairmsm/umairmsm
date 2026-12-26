@@ -1,19 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" width="600" height="230" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="600" height="270" role="img" aria-labelledby="t d">
 <title id="t">Transmission end</title>
-<desc id="d">Footer. A signal line settles flat between the words Transmission end and Verify before merge.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071226"/><stop offset="1" stop-color="#12294A"/></linearGradient>
-<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#6CC9FF" fill-opacity=".13"/></pattern>
-<clipPath id="card"><rect x="1" y="1" width="598" height="228" rx="14"/></clipPath></defs>
+<desc id="d">Footer. Signal waves rise and settle between the words Transmission end and Small changes, verify before merge.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050D1C"/><stop offset=".55" stop-color="#0B1B33"/><stop offset="1" stop-color="#14305A"/></linearGradient>
+<radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="300.0" cy="148.5" r="270.0"><stop offset="0" stop-color="#6CC9FF" stop-opacity=".24"/><stop offset="1" stop-color="#6CC9FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="fg" gradientUnits="userSpaceOnUse" cx="300.0" cy="148.5" r="288.0"><stop offset=".2" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+<mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="270"><rect width="600" height="270" fill="url(#fg)"/></mask>
+<linearGradient id="shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect x="1" y="1" width="598" height="268" rx="16"/></clipPath>
+</defs>
 <style>
 .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
 .s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:800}
-.sig{stroke-dasharray:120 1200;animation:sig 6s linear infinite}
-@keyframes sig{from{stroke-dashoffset:120}to{stroke-dashoffset:-1200}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.sig{opacity:0}}
+.fb{transform-box:fill-box;transform-origin:center}
+.belt{animation:belt 1.4s linear infinite}
+@keyframes belt{to{stroke-dashoffset:-28}}
+.mote{opacity:0;animation:mote 7s linear infinite}
+@keyframes mote{0%{transform:translateY(0);opacity:0}25%{opacity:.8}100%{transform:translateY(-110px);opacity:0}}
+.sweep{animation:sweep 7s ease-in-out infinite}
+@keyframes sweep{0%,35%{transform:translateX(0)}75%,100%{transform:translateX(1700px)}}
+.eye{animation:eye 4.2s infinite}
+@keyframes eye{0%,94%,100%{opacity:1}97%{opacity:.1}}
+.wv{animation:wv 3s ease-in-out infinite alternate}.w1{animation-duration:4.1s}.w2{animation-duration:5.3s}@keyframes wv{0%{transform:scaleY(1)}100%{transform:scaleY(-1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<g clip-path="url(#card)"><rect width="600" height="230" fill="url(#bg)"/><rect width="600" height="230" fill="url(#dots)"/>
-<text class="s" x="300.0" y="58" font-size="36" fill="#FFF3DC" text-anchor="middle" letter-spacing="6">TRANSMISSION END</text>
-<path d="M0 120H240.0L256.0 92L276.0 148L296.0 80L316.0 142L332.0 108L344.0 120H600" fill="none" stroke="#2A4A75" stroke-width="4" stroke-linejoin="round"/><path class="sig" d="M0 120H240.0L256.0 92L276.0 148L296.0 80L316.0 142L332.0 108L344.0 120H600" fill="none" stroke="#6CC9FF" stroke-width="5" stroke-linejoin="round"/><text class="m" x="300.0" y="186" font-size="23" fill="#6CC9FF" text-anchor="middle" letter-spacing="1">SMALL CHANGES. VERIFY BEFORE MERGE.</text>
-<path d="M0 216H600V223H0Z" fill="#FFF3DC"/><path d="M0 223H600V230H0Z" fill="#E5383B"/></g>
-<rect x="1.5" y="1.5" width="597" height="227" rx="14" fill="none" stroke="#2A4A75" stroke-width="3"/>
+<g clip-path="url(#card)"><rect width="600" height="270" fill="url(#bg)"/><rect width="600" height="270" fill="url(#glow)"/>
+<path d="M300 -568.8L-947.1 151.2M300 -568.8L1547.1 151.2M334.6 -548.8L-912.4 171.2M265.4 -548.8L1512.4 171.2M369.3 -528.8L-877.8 191.2M230.7 -528.8L1477.8 191.2M403.9 -508.8L-843.2 211.2M196.1 -508.8L1443.2 211.2M438.6 -488.8L-808.5 231.2M161.4 -488.8L1408.5 231.2M473.2 -468.8L-773.9 251.2M126.8 -468.8L1373.9 251.2M507.8 -448.8L-739.2 271.2M92.2 -448.8L1339.2 271.2M542.5 -428.8L-704.6 291.2M57.5 -428.8L1304.6 291.2M577.1 -408.8L-669.9 311.2M22.9 -408.8L1269.9 311.2M611.8 -388.8L-635.3 331.2M-11.8 -388.8L1235.3 331.2M646.4 -368.8L-600.7 351.2M-46.4 -368.8L1200.7 351.2M681.1 -348.8L-566 371.2M-81.1 -348.8L1166 371.2M715.7 -328.8L-531.4 391.2M-115.7 -328.8L1131.4 391.2M750.3 -308.8L-496.7 411.2M-150.3 -308.8L1096.7 411.2M785 -288.8L-462.1 431.2M-185 -288.8L1062.1 431.2M819.6 -268.8L-427.5 451.2M-219.6 -268.8L1027.5 451.2M854.3 -248.8L-392.8 471.2M-254.3 -248.8L992.8 471.2M888.9 -228.8L-358.2 491.2M-288.9 -228.8L958.2 491.2M923.5 -208.8L-323.5 511.2M-323.5 -208.8L923.5 511.2M958.2 -188.8L-288.9 531.2M-358.2 -188.8L888.9 531.2M992.8 -168.8L-254.3 551.2M-392.8 -168.8L854.3 551.2M1027.5 -148.8L-219.6 571.2M-427.5 -148.8L819.6 571.2M1062.1 -128.8L-185 591.2M-462.1 -128.8L785 591.2M1096.7 -108.8L-150.3 611.2M-496.7 -108.8L750.3 611.2M1131.4 -88.8L-115.7 631.2M-531.4 -88.8L715.7 631.2M1166 -68.8L-81.1 651.2M-566 -68.8L681.1 651.2M1200.7 -48.8L-46.4 671.2M-600.7 -48.8L646.4 671.2M1235.3 -28.8L-11.8 691.2M-635.3 -28.8L611.8 691.2M1269.9 -8.8L22.9 711.2M-669.9 -8.8L577.1 711.2M1304.6 11.2L57.5 731.2M-704.6 11.2L542.5 731.2M1339.2 31.2L92.2 751.2M-739.2 31.2L507.8 751.2M1373.9 51.2L126.8 771.2M-773.9 51.2L473.2 771.2M1408.5 71.2L161.4 791.2M-808.5 71.2L438.6 791.2M1443.2 91.2L196.1 811.2M-843.2 91.2L403.9 811.2M1477.8 111.2L230.7 831.2M-877.8 111.2L369.3 831.2M1512.4 131.2L265.4 851.2M-912.4 131.2L334.6 851.2M1547.1 151.2L300 871.2M-947.1 151.2L300 871.2" fill="none" stroke="#6CC9FF" stroke-opacity="0.14" mask="url(#fade)"/><g transform="translate(0 151)"><path class="wv w0" d="M0 0.0L10 0.1L20 0.1L30 0.1L40 0.0L50 -0.2L60 -0.5L70 -0.5L80 -0.0L90 0.9L100 1.6L110 1.5L120 0.0L130 -2.5L140 -4.4L150 -3.9L160 -0.0L170 5.7L180 9.6L190 7.9L200 0.0L210 -10.5L220 -16.7L230 -13.1L240 -0.0L250 15.5L260 23.3L270 17.3L280 -0.0L290 -18.3L300 -26.0L310 -18.3L320 -0.0L330 17.3L340 23.3L350 15.5L360 0.0L370 -13.1L380 -16.7L390 -10.5L400 -0.0L410 7.9L420 9.6L430 5.7L440 0.0L450 -3.9L460 -4.4L470 -2.5L480 -0.0L490 1.5L500 1.6L510 0.9L520 0.0L530 -0.5L540 -0.5L550 -0.2L560 0.0L570 0.1L580 0.1L590 0.1L600 0.0" fill="none" stroke="#2F5688" stroke-opacity="1" stroke-width="3" vector-effect="non-scaling-stroke"/></g><g transform="translate(0 151)"><path class="wv w1" d="M0 0.1L10 0.1L20 0.1L30 0.1L40 -0.1L50 -0.4L60 -0.6L70 -0.7L80 -0.3L90 0.6L100 1.8L110 2.8L120 2.8L130 1.2L140 -2.1L150 -6.0L160 -8.7L170 -8.1L180 -3.2L190 5.3L200 14.3L210 19.3L220 16.9L230 6.1L240 -9.6L250 -24.1L260 -30.4L270 -24.7L280 -8.4L290 12.3L300 28.6L310 33.7L320 25.6L330 8.1L340 -11.0L350 -24.1L360 -26.4L370 -18.7L380 -5.5L390 7.0L400 14.3L410 14.6L420 9.7L430 2.7L440 -3.2L450 -6.0L460 -5.7L470 -3.5L480 -0.9L490 1.0L500 1.8L510 1.6L520 0.9L530 0.2L540 -0.2L550 -0.4L560 -0.3L570 -0.2L580 -0.0L590 0.0L600 0.1" fill="none" stroke="#6CC9FF" stroke-opacity="0.55" stroke-width="3" vector-effect="non-scaling-stroke"/></g><g transform="translate(0 151)"><path class="wv w2" d="M0 0.1L10 0.1L20 0.0L30 -0.1L40 -0.3L50 -0.5L60 -0.8L70 -0.9L80 -0.7L90 -0.1L100 1.1L110 2.7L120 4.3L130 5.4L140 5.2L150 3.1L160 -1.2L170 -7.2L180 -13.5L190 -18.1L200 -19.1L210 -14.9L220 -5.3L230 8.0L240 22.1L250 33.1L260 37.3L270 32.9L280 20.1L290 1.8L300 -17.5L310 -32.7L320 -40.0L330 -38.0L340 -27.7L350 -12.3L360 3.8L370 16.5L380 23.5L390 23.9L400 19.1L410 11.3L420 3.1L430 -3.5L440 -7.3L450 -8.3L460 -7.1L470 -4.7L480 -2.2L490 -0.1L500 1.1L510 1.5L520 1.4L530 1.0L540 0.6L550 0.2L560 -0.0L570 -0.1L580 -0.2L590 -0.1L600 -0.1" fill="none" stroke="#FFF3DC" stroke-opacity="1" stroke-width="4" vector-effect="non-scaling-stroke"/></g><text class="s" x="300" y="75.6" font-size="37" fill="#FFF3DC" text-anchor="middle" letter-spacing="5">TRANSMISSION END</text><text class="m" x="300" y="234.9" font-size="24" fill="#6CC9FF" text-anchor="middle" letter-spacing="1">SMALL CHANGES. VERIFY BEFORE MERGE.</text><path d="M0 256H600V263H0Z" fill="#FFF3DC"/><path d="M0 263H600V270H0Z" fill="#E5383B"/><g ><g class="sweep"><path d="M-260 0H-120L-200 270H-340Z" fill="url(#shine)"/></g></g>
+</g>
+<rect x="1.5" y="1.5" width="597" height="267" rx="16" fill="none" stroke="#2F5688" stroke-width="3"/>
 </svg>

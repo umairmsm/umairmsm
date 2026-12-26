@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 768px)" srcset="assets/hero-mobile.svg">
-    <img src="assets/hero.svg" width="100%" alt="Command Center: Mohomed Umair, Operations Support Specialist (L3). Agents send changes to a gate; approved changes reach production and a red one is stopped.">
+    <img src="assets/hero.svg" width="100%" alt="Command Center: Mohomed Umair, Operations Support Specialist (L3). Agents put work on a conveyor; a gate reviews it, passes good work to production and blocks a red item.">
   </picture>
 </p>
 
@@ -76,6 +76,13 @@
 
 ## 03 · Proof Database
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/proof-mobile.svg">
+    <img src="assets/proof.svg" width="100%" alt="Five equal server blocks lift one at a time: agent-loop-kit, wp-site-kit, agent-skills-kit, second-brain-kit and wsl2-devbox. Each is described below.">
+  </picture>
+</p>
+
 Public repositories. Read the code rather than take my word for it.
 
 <table>
@@ -133,7 +140,7 @@ Also public: **n8n-gcp-deploy**, low-cost n8n on Google Cloud Platform that stay
 <p align="center">
   <picture>
     <source media="(max-width: 768px)" srcset="assets/guardrails-mobile.svg">
-    <img src="assets/guardrails.svg" width="100%" alt="A change passes four gates in order: review gates, scoped permissions, audit logging and customer-data exclusions. Agent access comes last.">
+    <img src="assets/guardrails.svg" width="100%" alt="An access request passes four gates in order: review gates, scoped permissions, audit logging and customer-data exclusions. The agent wakes only at the end.">
   </picture>
 </p>
 
@@ -158,6 +165,13 @@ Small, scoped changes. Verify before merge.
 </p>
 
 ## 05 · Roadmap
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 768px)" srcset="assets/roadmap-mobile.svg">
+    <img src="assets/roadmap.svg" width="100%" alt="Three solid bases with dashed blueprint blocks above them, showing planned work for agent-loop-kit, agent-skills-kit and second-brain-kit. The same items are listed below.">
+  </picture>
+</p>
 
 Open work from my public repos. No dates, and nothing here is finished yet.
 
@@ -187,7 +201,7 @@ Open work from my public repos. No dates, and nothing here is finished yet.
 Open to global remote work. Reach me on LinkedIn.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohomedumair"><img src="assets/connect-linkedin.svg" width="320" alt="Connect with Mohomed Umair on LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/mohomedumair"><img src="assets/connect-linkedin.svg" width="360" alt="Connect with Mohomed Umair on LinkedIn"></a>
 </p>
 
 <p align="center"><a href="https://www.linkedin.com/in/mohomedumair">linkedin.com/in/mohomedumair</a></p>

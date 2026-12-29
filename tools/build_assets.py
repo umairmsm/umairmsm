@@ -172,7 +172,7 @@ def headers():
             zs={console:14,stack:11.5,cubes:13,gate:12,net:11,steps:14,letter:15}[fn]; g=Iso(ox if w==1200 else 552,{stack:72,gate:80,cubes:62,letter:56}.get(fn,68),zs if w==1200 else zs*.8); b+=fn(g)
             wrap(f'section-0{i}{sfx}',w,h,f'Section 0{i}: {t}',b)
 
-CARDS=[('wsl2-devbox',('One command builds it,','21 checks prove it'),'Shell',drive),('agent-loop-kit',('Every agent commit','goes through a gate'),'Python',gate),('second-brain-kit',('An always-on assistant','with no shell access'),'Python',scoped),('agent-skills-kit',('Skills matched to','your stack'),'HTML',shelf)]
+CARDS=[('wsl2-devbox',('One command builds it,','a verify script proves it'),'Shell',drive),('agent-loop-kit',('Every agent commit','goes through a gate'),'Python',gate),('second-brain-kit',('An always-on assistant','with no shell access'),'Python',scoped),('agent-skills-kit',('Skills matched to','your stack'),'HTML',shelf)]
 def cards():
     for n,ls,lang,fn in CARDS:
         g=Iso(640,205,29)

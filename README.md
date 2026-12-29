@@ -18,7 +18,7 @@
   </picture>
 </p>
 
-I'm **Mohomed Umair**, an Operations Support Specialist (L3). **My work is operational support and troubleshooting:** Microsoft 365, Microsoft Entra, Sophos, Windows and Linux. I also put the guardrails in before AI agents get near production.
+I'm **Mohomed Umair**, an Operations Support Specialist (L3). **I keep a multi-site business connected, and I've done it fully remotely since 2022:** firewalls, site-to-site VPN, voice, Microsoft 365 and servers. I also put the guardrails in before AI agents get near production.
 
 - **How I work:** evidence first, then analysis, then the fix
 - **Hours:** UTC+5:30, with follow-the-sun cover for EU mornings and APAC
@@ -38,11 +38,15 @@ I'm **Mohomed Umair**, an Operations Support Specialist (L3). **My work is opera
   </picture>
 </p>
 
-**Areas I support and troubleshoot:**
+**Problems I've traced to the root cause:**
 
-- **Microsoft 365 and Microsoft Entra:** cloud productivity, identity and access support
-- **Sophos:** firewall support and troubleshooting
-- **Windows and Linux:** server support and troubleshooting
+- **Callers could only hear one side.** The phone system was advertising a private address. I corrected the SIP NAT settings.
+- **VPN tunnels kept dropping.** A central policy sync was overwriting the local firewall settings.
+- **SQL backups silently got stuck.** A server clock jump had written backup schedules dated in the future. I fixed the schedules and hardened time sync.
+
+**Email migration:** I moved company email from Postfix to Exchange Online.
+
+**At home:** a self-hosted lab with zero-trust access, version-pinned containers, Prometheus and Grafana monitoring, and encrypted off-site backups.
 
 <p>
   <picture>

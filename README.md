@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 768px)" srcset="assets/banner-mobile.svg">
-    <img src="assets/banner.svg" width="100%" alt="Mohomed Umair, L3 Infrastructure &amp; Network Engineer. Sophos firewalls, VPN, voice and Microsoft 365. Open to global remote, UTC+5:30. The animation shows a failed server module being replaced: an agent's fix passes a review gate, scoped access, a customer-data exclusion and an audit log before production recovers.">
+    <img src="assets/banner.svg" width="100%" alt="Mohomed Umair, Operations Support Specialist (L3). Sophos firewalls, VPN, voice and Microsoft 365. Open to global remote, UTC+5:30. The animation shows a failed server module being replaced: an agent's fix passes a review gate, scoped access, a customer-data exclusion and an audit log before production recovers.">
   </picture>
 </p>
 
@@ -18,7 +18,7 @@
   </picture>
 </p>
 
-I'm **Mohomed Umair**, an L3 Infrastructure & Network Engineer. **I keep a multi-site business connected, and I've done it 100% remotely since 2022:** firewalls, site-to-site VPN, voice, Microsoft 365 and servers. I also put the guardrails in before AI agents get near production.
+I'm **Mohomed Umair**, an Operations Support Specialist (L3). **I keep a multi-site business connected, and I've done it fully remotely since 2022:** firewalls, site-to-site VPN, voice, Microsoft 365 and servers. I also put the guardrails in before AI agents get near production.
 
 - **How I work:** evidence first, then analysis, then the fix
 - **Hours:** UTC+5:30, with follow-the-sun cover for EU mornings and APAC
@@ -44,7 +44,7 @@ I'm **Mohomed Umair**, an L3 Infrastructure & Network Engineer. **I keep a multi
 - **VPN tunnels kept dropping.** A central policy sync was overwriting the local firewall settings.
 - **SQL backups silently got stuck.** A server clock jump had written backup schedules dated in the future. I fixed the schedules and hardened time sync.
 
-**Now:** moving company email from Postfix to Exchange Online.
+**Email migration:** I moved company email from Postfix to Exchange Online.
 
 **At home:** a self-hosted lab with zero-trust access, version-pinned containers, Prometheus and Grafana monitoring, and encrypted off-site backups.
 

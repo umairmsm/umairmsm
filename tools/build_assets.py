@@ -16,7 +16,7 @@ import film
 from film import NAVY, STEEL, SLATE, WHITE, GREEN
 
 NAME = 'Mohomed Umair'
-ROLE = 'L3 Infrastructure & Network Engineer'
+ROLE = 'Operations Support Specialist (L3)'
 FOCUS = 'Sophos firewalls, VPN, voice and Microsoft 365'
 STATUS = 'Open to global remote'
 ZONE = 'UTC+5:30'
